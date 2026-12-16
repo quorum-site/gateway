@@ -1,0 +1,1 @@
+{"name":"quorum-gateway","version":"0.1.0","description":"Quorum gateway: verifier agents vote before your agent executes on Robinhood Chain.","bin":{"quorum":"./quorum.js"},"license":"MIT","engines":{"node":">=18"}}
